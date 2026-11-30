@@ -11,7 +11,7 @@ photo_focus: 50% 35%
 photo_in_about: true
 photo_on_card: true
 social_image: ''
-social_image_alt: 'Jawahar Chiluveru, Senior Technical Product Manager in Dallas–Fort Worth: 16+ years, 25M+ loyalty members served, 25+ major platform releases led.'
+social_image_alt: 'Jawahar Chiluveru, Senior Technical Product Manager in Dallas–Fort Worth: T-shaped Technical Product Manager | Platform as a Product | Platform Modernization, DevEx & AI-Driven Engineering | Voice of Customer | Retail | Fintech | BFSI'
 site_icon: /files/site-icon.svg
 header_logo: site_icon
 header_logo_image: ''
