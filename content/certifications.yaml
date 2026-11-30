@@ -99,3 +99,20 @@ items:
     badge: ''
     logo: sololearn
     mark: ''
+  - name: AI Skills for Product Managers
+    issuer: SAFe by Scaled Agile, Inc.
+    issue_month: 10
+    issue_year: 2026
+    expiry_month: null
+    expiry_year: null
+    credential_id: 4e385bca-76a0-4c0e-bc5f-748afbfd2753
+    credential_url: https://www.credly.com/badges/4e385bca-76a0-4c0e-bc5f-748afbfd2753/public_url
+    skills: []
+    media:
+      - url: ''
+        file: ''
+        title: ''
+        description: ''
+    badge: /files/blob.png
+    logo: ''
+    mark: ''
