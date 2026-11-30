@@ -4,14 +4,14 @@ role: Senior Technical Product Manager
 location: Dallas–Fort Worth, TX
 tagline: Technical Product Manager delivering scalable digital platforms across retail, e-commerce, fintech and enterprise systems.
 seo_title: Jawahar Chiluveru | Senior Technical PM, Platform & Loyalty
-description: Senior Technical Product Manager in Dallas–Fort Worth. building loyalty, omnichannel and developer experience platforms
+description: Senior Technical Product Manager in Dallas–Fort Worth. building loyalty, omnichannel and developer experience platforms for Catalyst Brands LLC, Levi's, 7-Eleven and PayPal.
 photo: /files/WhatsApp Image 2026-11-12 at 1.40.16 PM.jpeg
 photo_alt: Jawahar Chiluveru
 photo_focus: 50% 35%
 photo_in_about: true
 photo_on_card: true
 social_image: ''
-social_image_alt: 'Jawahar Chiluveru, Senior Technical Product Manager in Dallas–Fort Worth: T-shaped Technical Product Manager | Platform as a Product | Platform Modernization, DevEx & AI-Driven Engineering | Voice of Customer | Retail | Fintech | BFSI'
+social_image_alt: 'Jawahar Chiluveru, Senior Technical Product Manager in Dallas–Fort Worth:'
 site_icon: /files/site-icon.svg
 header_logo: site_icon
 header_logo_image: ''
