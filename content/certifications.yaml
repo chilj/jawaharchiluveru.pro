@@ -45,6 +45,19 @@ items:
     badge: /files/31d8f0fa-0d99-4908-8ec1-ff00f8273124.png
     logo: '#FF3621'
     mark: ''
+  - name: 'Claude Academy: Claude Platform 101'
+    issuer: Anthropic
+    issue_month: 10
+    issue_year: 2026
+    expiry_month: null
+    expiry_year: null
+    credential_id: ''
+    credential_url: https://academy.claude.com/verify/33f95b8fa0376fcc1993825eab9269e7
+    skills: []
+    media: []
+    badge: /files/Screenshot 2026-11-30 at 11.08.47 AM.png
+    logo: ''
+    mark: ''
   - name: Certified SAFe® 6 Product Owner/Product Manager
     issuer: Scaled Agile
     issue_month: null
