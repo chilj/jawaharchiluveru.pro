@@ -4,7 +4,7 @@ role: Senior Technical Product Manager
 location: Dallas–Fort Worth, TX
 tagline: Technical Product Manager delivering scalable digital platforms across retail, e-commerce, fintech and enterprise systems.
 seo_title: Jawahar Chiluveru | Senior Technical PM, Platform & Loyalty
-description: Senior Technical Product Manager in Dallas–Fort Worth. building loyalty, omnichannel and developer experience platforms for Catalyst Brands LLC, Levi's, 7-Eleven and PayPal.
+description: Senior Technical Product Manager in Dallas–Fort Worth. building loyalty, omnichannel and developer experience platforms
 photo: /files/WhatsApp Image 2026-11-12 at 1.40.16 PM.jpeg
 photo_alt: Jawahar Chiluveru
 photo_focus: 50% 35%
@@ -26,19 +26,9 @@ stats:
     label: major platform releases led across industries
 ---
 
-I turn complex, cross-functional modernization efforts into measurable business outcomes — the kind of TPM who can sit in an architecture review and a steering committee meeting on the same day and speak both languages fluently.
+Technical Product Manager with 13+ years leading platform modernization, API ecosystem, shared-services architecture, and loyalty and lifecycle-marketing platform programs for Fortune 500 retail, fintech, and insurance organizations. Delivers measurable business outcomes by managing scope, schedule, cost, and risk across architecture reviews and executive steering committees. Produces ROI models, executive white papers, and GO/NO-GO recommendations grounded in data.
 
-Over 13+ years, I've led platform modernization, API ecosystems, shared-services architecture, and loyalty/lifecycle-marketing platforms for organizations ranging from Fortune 500 retailers to fintech and insurance leaders. 
-
-Skilled in all stages of the software product lifecycle — from project resource estimation and product increment/release scheduling to delineating process requirements. 
-
-I'm meticulous about tracking and reporting on every facet of a project: status, cost, and issue resolution, so stakeholders always have a clear line of sight into delivery health.
-
-I bring a techno-functional lens to every engagement — architectural literacy across AWS/EKS, GitLab CI/CD, Dynatrace, Datadog, and Spring Boot, paired with metric-driven program management using DORA, SPACE frameworks. 
-
-I'm known for evidence-forward, steering-committee-grade deliverables: ROI models, executive white papers, ROI calculators, and clear GO/NO-GO recommendations grounded in real data — not manufactured causation.
-
-Master's Degrees in Engineering Management from The University of Texas at Arlington, Texas, and Business Administration from the National Institute of Technology, Warangal, India.
+Platform Modernization · API Ecosystems · Shared-Services Architecture · Loyalty and Lifecycle Marketing · Product Lifecycle Management · Resource Estimation · Release Planning · Status, Cost, and Issue Tracking · Steering Committee Reporting · ROI Modeling · DORA · SPACE · AWS/EKS · GitLab CI/CD · Dynatrace · Datadog · Spring Boot
 
 ### Industry Experience
 
