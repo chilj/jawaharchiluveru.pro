@@ -124,3 +124,19 @@ jobs:
           echo "Tagged $GITHUB_SHA as $T"
           git fetch -q --tags
           git tag -l 'deploy-*' | sort -r | tail -n +31 | while read -r old; do git push origin --delete "$old" || true; done
+          echo "TAG=$T" >> "$GITHUB_ENV"
+      # Record the release in README.md's Deployments table. Pushed with the workflow token, which
+      # doesn't start another deploy; retried on top of any newer commit (e.g. an editor save).
+      - name: Record the release in the README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          SUBJECT=$(git log -1 --format=%s "$GITHUB_SHA")
+          for attempt in 1 2 3; do
+            git fetch -q origin main && git checkout -q -B main origin/main
+            python3 .github/scripts/record_deploy.py "$TAG" "$GITHUB_SHA" "$SUBJECT" "$GITHUB_REPOSITORY" | grep -q "README updated" || { echo "Already recorded"; exit 0; }
+            git commit -qam "Record deployment $TAG [skip ci]" && git push -q origin main && { echo "Recorded $TAG"; exit 0; }
+            sleep $((attempt * 5))
+          done
+          echo "::warning::Couldn't record $TAG in README.md (the site itself deployed fine)."
+

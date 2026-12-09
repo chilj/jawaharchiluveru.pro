@@ -33,6 +33,32 @@ apps/
     └── cms/config.yml    forms for the content editor at /admin
 ```
 
+## Deployments
+
+The latest releases of the live site, newest first. Added automatically after each successful deploy
+(`.github/workflows/deploy.yml`, "Tag this release"); the 15 most recent are kept. Each release tag can
+be restored with **Actions → Roll back site**.
+
+<!-- deployments:start -->
+| Deployed (UTC) | Release tag | Commit | Change |
+| --- | --- | --- | --- |
+| 2026-12-02 17:00 | `deploy-20261202-170039` | [`b64376f`](https://github.com/chilj/jawaharchiluveru.pro/commit/b64376f0098708383bf2580bcb7177c92781c92b) | Update Profile & settings "about" |
+| 2026-11-30 19:14 | `deploy-20261130-191433` | [`e93ca78`](https://github.com/chilj/jawaharchiluveru.pro/commit/e93ca78504b91417c55e2a27ee8fc5d523bd64cf) | Update Profile & settings "about" |
+| 2026-11-30 18:35 | `deploy-20261130-183506` | [`71a6277`](https://github.com/chilj/jawaharchiluveru.pro/commit/71a62779aaa218b93950a96904a23d8f9a7debe8) | Update Profile & settings "certifications" |
+| 2026-11-30 17:14 | `deploy-20261130-171449` | [`7d5d7b6`](https://github.com/chilj/jawaharchiluveru.pro/commit/7d5d7b6b6233168607b2e7ed43cc864925518f07) | Update Profile & settings "certifications" +1 |
+| 2026-11-30 17:12 | `deploy-20261130-171252` | [`2a88715`](https://github.com/chilj/jawaharchiluveru.pro/commit/2a887156533c05df7e706ff9e357a8df17453342) | Update Profile & settings "certifications" +1 |
+| 2026-11-30 17:06 | `deploy-20261130-170615` | [`b7fb09d`](https://github.com/chilj/jawaharchiluveru.pro/commit/b7fb09d3456639a48fbfb3736e7076a4a22be9d7) | Update Profile & settings "certifications" |
+| 2026-11-30 16:43 | `deploy-20261130-164310` | [`1e2d3e1`](https://github.com/chilj/jawaharchiluveru.pro/commit/1e2d3e12babb2c7083eb524b845a5a47d3add663) | Update Profile & settings "about" |
+| 2026-11-24 22:53 | `deploy-20261124-225306` | [`787c204`](https://github.com/chilj/jawaharchiluveru.pro/commit/787c2041fb4f2ecac3433aee087ab84fdb8d3926) | Merge Bento as the default home page |
+| 2026-11-24 22:46 | `deploy-20261124-224614` | [`cf794b9`](https://github.com/chilj/jawaharchiluveru.pro/commit/cf794b983cbfdd8c2e26464d298586d86c7fcd4b) | Update Profile & settings "experiment" |
+| 2026-11-24 22:42 | `deploy-20261124-224201` | [`3986e8a`](https://github.com/chilj/jawaharchiluveru.pro/commit/3986e8a90247b19aba37f0d8703f0c6e441bf5a3) | Update Profile & settings "about" +1 |
+| 2026-11-24 22:31 | `deploy-20261124-223121` | [`6f8ff7a`](https://github.com/chilj/jawaharchiluveru.pro/commit/6f8ff7a22b4a555dfdd1609b36071c3245a20abf) | Update Profile & settings "about" |
+| 2026-11-24 22:30 | `deploy-20261124-223009` | [`4c970f5`](https://github.com/chilj/jawaharchiluveru.pro/commit/4c970f5187596bc594352d5696671657d2ae8694) | Update Profile & settings "about" |
+| 2026-11-24 22:22 | `deploy-20261124-222200` | [`525cc7c`](https://github.com/chilj/jawaharchiluveru.pro/commit/525cc7cc9973be184fb4940b5dba8316128a53db) | Update Profile & settings "resume" +1 |
+| 2026-11-24 22:19 | `deploy-20261124-221958` | [`7eff5d7`](https://github.com/chilj/jawaharchiluveru.pro/commit/7eff5d77c1e40e867eab1b79c5dfa6ef8b22081d) | Update Role "2009-11-progressive-digital-media" |
+| 2026-11-24 22:17 | `deploy-20261124-221725` | [`789d8dc`](https://github.com/chilj/jawaharchiluveru.pro/commit/789d8dcad1dfa7ceb82ba6eeb435f0a520caf069) | Merge Show on site toggle for career roles |
+<!-- deployments:end -->
+
 ## Content editor
 
 Go to **https://www.jawaharchiluveru.pro/admin/** to edit everything in `content/` through forms:

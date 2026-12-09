@@ -8,3 +8,5 @@
 - Content lives in `content/`; `apps/web/` renders it. See README.md for the content model,
   the `status` flags (planned / draft / published) and the editor at `/admin`.
 - `npm run build` is the live site; `npm run build:review` also renders planned and draft entries.
+- README.md's **Deployments** table is updated automatically after every deploy (deploy.yml, "Record the
+  release in the README"); don't edit its rows by hand. Pull before working: that step commits to `main`.
