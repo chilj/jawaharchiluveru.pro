@@ -11,7 +11,7 @@ date: 2026-12-11
 updated: 2026-12-11
 tags:
   - Load Testing, Performance Testing, SLA, Release Management, Ready4Peak, Performance Engineering, Go/No-Go Decision, P95 Response Time, Peak Traffic Readiness, APM, Observability, Google Cloud Run, Claude Code, DevOps, SRE
-status: draft
+status: published
 ---
 
 ## Why load test analysis takes so long
