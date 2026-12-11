@@ -12,7 +12,7 @@
     "@fontsource-variable/ibm-plex-sans": "5.3.0",
     "@fontsource-variable/sora": "5.3.0",
     "@sveltia/cms": "0.248.0",
-    "astro": "7.4.1",
+    "astro": "7.4.7",
     "lucide-static": "1.57.0",
     "simple-icons": "16.35.0",
     "web-vitals": "6.2.2",
